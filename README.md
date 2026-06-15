@@ -72,7 +72,3 @@ class SummarizerOutput(BaseModel):
 ```bash
 cd backend && pytest tests/
 ```
-
-## Honest note
-
-This repo ships a working multi-agent runner with structured handoffs. There are no production users or SLA metrics — if you plan to cite any, measure them yourself first.
